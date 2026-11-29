@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Task Board",
+    "description": "Collects the tasks planned in the current session into a checklist grouped by category, sortable by priority and status, with check state written back."
+  }
+}
