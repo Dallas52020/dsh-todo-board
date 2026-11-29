@@ -5,6 +5,7 @@ node_modules/
 
 # 授权与临时脚本，不进仓库
 _gh_token.txt
+_pat.txt
 _gh_device.json
 _ghcode.mjs
 _ghpoll.mjs
