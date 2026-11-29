@@ -7,6 +7,7 @@ node_modules/
 _gh_token.txt
 _pat.txt
 _gh_device.json
+_gh_scope.txt
 _ghcode.mjs
 _ghpoll.mjs
 _quicknet.mjs
