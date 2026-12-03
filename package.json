@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-todo-board",
-  "version": "0.5.7",
+  "version": "0.6.1",
   "private": true,
   "type": "module",
   "description": "Task board for the current session: extracts planned todos, groups by category, sorts by priority/status, writes check state back through a local API, and lets the user add their own tasks from a corner button.",
